@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy · Tidily</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f2f8f7;
+            --card: #ffffff;
+            --text: #0f172a;
+            --muted: #64748b;
+            --border: #d1e7e2;
+            --accent: #0f766e;
+            --accent-soft: #e6f7f5;
+            --danger: #dc2626;
+            --radius: 14px;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: radial-gradient(circle at 10% 20%, #d9f3ef 0, #f2f8f7 25%, #f2f8f7 100%);
+            color: var(--text);
+            line-height: 1.65;
+            padding: 32px 18px 48px;
+        }
+
+        .page {
+            max-width: 920px;
+            margin: 0 auto;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            box-shadow: 0 20px 80px rgba(15, 23, 42, 0.06);
+            overflow: hidden;
+        }
+
+        header {
+            padding: 42px 48px 32px;
+            background: linear-gradient(135deg, #0f766e 0%, #0d9488 50%, #0f766e 100%);
+            color: #ffffff;
+        }
+
+        header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            max-width: 720px;
+            color: rgba(255, 255, 255, 0.86);
+            font-size: 15px;
+        }
+
+        .content {
+            padding: 32px 48px 44px;
+        }
+
+        .summary {
+            display: grid;
+            gap: 12px;
+            padding: 18px 20px;
+            background: var(--accent-soft);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            color: var(--text);
+            margin-bottom: 28px;
+        }
+
+        .summary strong { color: var(--accent); }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin: 26px 0 12px;
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+
+        p, li {
+            font-size: 15px;
+            color: var(--muted);
+        }
+
+        section {
+            padding: 18px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        ul {
+            margin: 10px 0 0 18px;
+            display: grid;
+            gap: 6px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+            background: #ccfbf1;
+            color: #0f766e;
+            border: 1px solid #99f6e4;
+        }
+
+        .contact {
+            display: grid;
+            gap: 4px;
+            margin-top: 10px;
+        }
+
+        a {
+            color: var(--accent);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        a:hover { text-decoration: underline; }
+
+        footer {
+            padding: 18px 48px 32px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        @media (max-width: 720px) {
+            body { padding: 20px 14px; }
+            header, .content, footer { padding: 26px 24px; }
+            header h1 { font-size: 24px; }
+            h2 { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <h1>Privacy Policy</h1>
+            <p>Tidily helps you organize household tasks by room and keep cleaning and maintenance routines on track. It's designed to work locally, so you don’t need an account and your data stays on your device, except for the minimal information required to process in‑app purchases through the App Store.</p>
+        </header>
+
+        <div class="content">
+            <div class="summary">
+                <span class="badge">At a glance</span>
+                <p><strong>No sign-up, no ads, no analytics.</strong> Your task lists, schedules, and settings live only on your device.</p>
+                <p>If you purchase premium, Apple and our purchase backend provider <strong>RevenueCat</strong> process App Store receipts to validate the transaction.</p>
+            </div>
+
+            <section>
+                <h2>1. How the app works</h2>
+                <p>Tidily stores your rooms, tasks, schedules, and preferences only in local iOS storage. Planning logic and summaries are computed on your device.</p>
+            </section>
+
+            <section>
+                <h2>2. Data we handle</h2>
+                <h3>On your device (never leaves the phone)</h3>
+                <ul>
+                    <li>Rooms and tasks: names, icons, and organization.</li>
+                    <li>Schedules: due dates, recurrence rules, reschedules, and skips.</li>
+                    <li>Completion history: completed or skipped occurrences.</li>
+                    <li>Preferences: app settings such as language, theme, and notifications.</li>
+                    <li>Derived summaries: counts and rollups used in Today and Week views.</li>
+                </ul>
+
+                <h3>In‑app purchases</h3>
+                <ul>
+                    <li>Purchases are processed by Apple. We do not receive or store payment information or personal data (name, email, payment method).</li>
+                    <li>Apple issues an encrypted receipt we validate to confirm your active purchase or subscription.</li>
+                </ul>
+
+                <h3>RevenueCat (receipt management)</h3>
+                <p>RevenueCat processes in‑app purchases (such as Tidily Pro subscriptions) through the App Store and validates receipts. RevenueCat receives:</p>
+                <ul>
+                    <li>An anonymous App User ID generated by the SDK.</li>
+                    <li>App Store receipts and purchased products (e.g., subscription identifier, start/expiration dates, status).</li>
+                    <li>Purchase metadata and minimal technical data for fraud prevention and device context (e.g., iOS platform, SDK version).</li>
+                </ul>
+                <p>We do not send RevenueCat your name, email, or other personal data. See the <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a> for details.</p>
+
+                <h3>Apple App Store</h3>
+                <p>Purchases are processed through Apple. See <a href="https://www.apple.com/privacy/" target="_blank" rel="noopener">Apple’s Privacy Policy</a> for details.</p>
+            </section>
+
+            <section>
+                <h2>3. What we do NOT do</h2>
+                <ul>
+                    <li>No analytics, advertising, or third‑party trackers.</li>
+                    <li>No selling, renting, or sharing your data with third parties.</li>
+                    <li>No access to your location, contacts, photos, or other device data.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. Retention and control</h2>
+                <ul>
+                    <li>Local data: kept until you uninstall the app or use “Reset all data” in Settings.</li>
+                    <li>Purchases: Apple receipts and RevenueCat anonymous IDs are retained while your subscription is active and according to their policies.</li>
+                    <li>iCloud: if enabled, backups are managed by Apple and can be removed from your iOS settings.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. Security</h2>
+                <p>Your local data is protected by iOS security measures. RevenueCat processes receipts over encrypted connections (HTTPS) and is hosted on industry‑standard compliant infrastructure.</p>
+            </section>
+
+            <section>
+                <h2>6. Children’s privacy</h2>
+                <p>Tidily is not directed to children under 13. We do not knowingly collect personal information from children.</p>
+            </section>
+
+            <section>
+                <h2>7. Legal bases (GDPR/UK GDPR)</h2>
+                <ul>
+                    <li><strong>Contract/performance:</strong> to deliver the app features you choose to use (local planning, schedules, calculations).</li>
+                    <li><strong>Legitimate interest:</strong> to prevent fraud and validate purchases via Apple receipts and RevenueCat.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>8. Your rights</h2>
+                <p>If you are in the EU/EEA, UK or similar jurisdictions, you can request access, correction, deletion, or portability of your personal data. Because we keep nearly all data on-device and process purchases through Apple/RevenueCat, you can:</p>
+                <ul>
+                    <li>Reset all data in the app (Settings → Reset all data) or uninstall the app to erase local information.</li>
+                    <li>Contact Apple for purchase history linked to your Apple ID.</li>
+                    <li>Reach us at <a href="mailto:hola@miguelpg.com">hola@miguelpg.com</a>; we will coordinate with RevenueCat if needed.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>9. International transfers</h2>
+                <p>RevenueCat may process purchase receipts in the United States or other countries. They apply safeguards such as Standard Contractual Clauses where required. Apple processes payments under its own terms and privacy policy.</p>
+            </section>
+
+            <section>
+                <h2>10. Changes to this policy</h2>
+                <p>We may update this policy to reflect changes in functionality or payment providers. We will post the latest update date and notify in‑app if a change is material.</p>
+            </section>
+
+            <section>
+                <h2>11. Contact</h2>
+                <div class="contact">
+                    <span>Owner: Miguel P.G.</span>
+                    <a href="mailto:hola@miguelpg.com">hola@miguelpg.com</a>
+                    <a href="https://miguelpg.com" target="_blank" rel="noopener">miguelpg.com</a>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <div>Last updated: March 11, 2026</div>
+            <div>App version: Tidily v1.2</div>
+        </footer>
+    </div>
+</body>
+</html>
